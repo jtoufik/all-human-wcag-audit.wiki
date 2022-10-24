@@ -39,7 +39,7 @@
 
 * Elke ARIA `rol` ondersteunt een specifieke subset van `aria-*` attributen. Als deze niet overeenkomen, worden de kenmerken 'aria-*' ongeldig.
 
-**2. [aria-hidden="true"] is niet aanwezig op het document <body>**
+**2. [aria-hidden="true"] is niet aanwezig op het document `<body>`**
 
 * Hulptechnologieën, zoals schermlezers, werken inconsistent wanneer `aria-hidden="true"` is ingesteld op het document `<body>`.
 
@@ -55,7 +55,7 @@
 
 * Labels zorgen ervoor dat formulier-besturings-elementen correct worden aangekondigd door ondersteunende technologieën, zoals schermlezers.
 
-**6. [user-scalable="no"] wordt niet gebruikt in het <meta name="viewport">-element en het [maximum-scale] attribuut is niet minder dan 5.**
+**6. [user-scalable="no"] wordt niet gebruikt in het `<meta name="viewport">`-element en het [maximum-scale] attribuut is niet minder dan 5.**
 
 * Zoomen uitschakelen is problematisch voor slechtziende gebruikers die afhankelijk zijn van schermvergroting om de inhoud van een webpagina goed te kunnen zien.
 
@@ -67,7 +67,7 @@
 
 * Tekst met weinig contrast is voor veel gebruikers moeilijk of onmogelijk te lezen.
 
-**9. Document heeft een <title>-element**
+**9. Document heeft een `<title>`-element**
 
 * De titel geeft gebruikers van schermlezers een overzicht van de pagina en gebruikers van zoekmachines vertrouwen er sterk op om te bepalen of een pagina relevant is voor hun zoekopdracht.
 
@@ -75,14 +75,14 @@
 
 * Als een pagina geen lang-attribuut specificeert, gaat een schermlezer ervan uit dat de pagina in de standaardtaal is die de gebruiker heeft gekozen bij het instellen van de schermlezer. Als de pagina niet in de standaardtaal is, kan de schermlezer de tekst van de pagina mogelijk niet correct aankondigen.
 
-**11. <html> element heeft een geldige waarde voor zijn [lang] attribuut**
+**11. `<html>` element heeft een geldige waarde voor zijn [lang] attribuut**
 
 * Door een geldige BCP 47-taal op te geven, kunnen schermlezers tekst correct aankondigen.
 
-**12. Lijsten bevatten alleen <li>-elementen en script ondersteunende elementen (<script> en <template>).**
+**12. Lijsten bevatten alleen `<li>`-elementen en script ondersteunende elementen (`<script>` en `<template>`).**
 
 * Schermlezers hebben een specifieke manier om lijsten aan te kondigen. Zorgen voor een juiste lijststructuur helpt de uitvoer van de schermlezer.
 
-**13. Lijstitems (<li>) bevinden zich in <ul> of <ol> bovenliggende elementen**
+**13. Lijstitems(`<li>`) bevinden zich in `<ul>`of `<ol>` bovenliggende elementen**
 
 * Schermlezers vereisen dat lijstitems (`<li>`) in een bovenliggende `<ul>` of `<ol>` staan ​​om correct te worden aangekondigd.
