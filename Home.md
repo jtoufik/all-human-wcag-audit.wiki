@@ -86,3 +86,14 @@
 **13. Lijstitems(`<li>`) bevinden zich in `<ul>`of `<ol>` bovenliggende elementen**
 
 * Schermlezers vereisen dat lijstitems (`<li>`) in een bovenliggende `<ul>` of `<ol>` staan ​​om correct te worden aangekondigd.
+
+***
+
+# 2. Handmatige tests
+
+## Keyboard-navigatie Test
+
+Ik ben gaan navigeren met de (Tab) knop door de website en wat mij als eerst opvalt is dat hij wat linkjes overslaat.
+
+![image](https://user-images.githubusercontent.com/112856590/197504244-6ab6c6aa-8b22-44f7-9757-771de364f46f.png)
+
