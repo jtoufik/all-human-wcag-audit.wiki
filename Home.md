@@ -10,7 +10,7 @@
 ***
 
 
-## Rapport van problemen
+## Rapport van problemen ❌
 
 **1. Knoppen hebben geen toegankelijke naam.**
 
@@ -33,7 +33,7 @@
 ***
 
 
-## Rapport van goede uitkomsten
+## Rapport van goede uitkomsten ✅
 
 **1. [aria-*] Attributen komen overeen met hun rollen**
 
