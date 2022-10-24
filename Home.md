@@ -16,19 +16,26 @@
 
 * Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als "knop", waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers.
 
+* **Oplossing:**  (name) toevoegen als attribuut `<button name="subject">`.
+
 
 **2. Afbeelding-elementen hebben geen [alt]-attributen.**
 
 * Informatieve elementen moeten streven naar korte, beschrijvende alternatieve tekst. Decoratieve elementen kunnen worden genegeerd met een leeg alt-attribuut.
 
+* **Oplossing:** Toevoegen van  `alt=""` attribuut.
 
 **3. Links hebben geen herkenbare naam.**
 
-* Linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) die herkenbaar, uniek en focusbaar is, verbetert de navigatie-ervaring voor gebruikers van schermlezers.
+* Linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) die herkenbaar, uniek en focus-baar is, verbetert de navigatie-ervaring voor gebruikers van schermlezers.
+
+* **Oplossing:** Toevoegen van  `alt=""` attribuut.
 
 **4. Kop-elementen staan ​​niet in een sequentieel aflopende volgorde.**
 
 * Correct geordende koppen die geen niveaus overslaan, geven de semantische structuur van de pagina weer, waardoor het gemakkelijker is om te navigeren en te begrijpen bij het gebruik van ondersteunende technologieën.
+
+* **Oplossing:** HTML Valideren.
 
 ***
 
@@ -91,9 +98,20 @@
 
 # 2. Handmatige tests
 
-## Keyboard-navigatie Test
+**1. Keyboard-navigatie Test**
 
-Ik ben gaan navigeren met de (Tab) knop door de website en wat mij als eerst opvalt is dat hij wat linkjes overslaat.
+* Ik ben gaan navigeren met de (Tab) knop door de website en wat mij als eerst opvalt is dat hij wat linkjes overslaat.
 
 ![image](https://user-images.githubusercontent.com/112856590/197504244-6ab6c6aa-8b22-44f7-9757-771de364f46f.png)
+
+* Hieronder is te zien dat de (Tab) niet links begint, maar gelijk naar onder.
+![image](https://user-images.githubusercontent.com/112856590/197504496-c0cfe00e-3a2b-478a-bdf2-135abea9962d.png)
+
+***
+
+**2. Screenreader Test**
+
+
+
+
 
