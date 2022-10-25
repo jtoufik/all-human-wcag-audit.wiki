@@ -1,4 +1,4 @@
-# 1. Lighthouse Audit
+# 1. Lighthouse Test
 
 
 **Website: https://www.buurtcampusoost.nl/**
@@ -96,6 +96,7 @@
 
 ***
 
+
 # 2. Handmatige tests
 
 **1. Keyboard-navigatie Test**
@@ -111,7 +112,27 @@
 
 **2. Screenreader Test**
 
+* Ik maakte gebruik van de VoiceOver optie om zo mijn screenreader te testen. Wat mij opviel is dat de informatiestroom wel logisch was, dat zat wel goed, maar alleen alle afbeeldingen hadden geen alt-tekst, waardoor je als beperkte persoon geen idee hebt wat daar nou staat, maar in meeste gevallen waren dat ook afbeeldingen die gebruikt worden voor vormgeving en die tellen natuurlijk niet mee.
+
+* Alle bedieningselementen hebben wel een label, dat hebben ze goed gedaan. Helaas werd de context van de pagina niet opgelezen door de reader, dus alle inhoud van de pagina werd dus overgeslagen en de focus was eigenlijk meer op de linkjes en de uitleg er onder werd dan jammer genoeg niet opgelezen.
+
+**3. Interactive elements Test**
+
+Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van niet-interactieve elementen. Het is moeilijk voor gebruikers om door een site of app te navigeren als ze niet kunnen zien of een element klikbaar is. 
+
+* De meeste interactieve elementen zijn linkjes op de website, maar de knoppen zijn wel goed te onderscheiden. zie hier onder:
+
+![image](https://user-images.githubusercontent.com/112856590/197801561-b4475d2d-14f0-4061-bcf1-91165be57507.png)
+
+* De linkjes wordt duidelijk weergeven op desktop met een underline, behalve in het menu balkje, hier krijgen de linkjes als je er over heen hovert geen underline. Bij de afbeeldingen is het te zien aan de cursor die veranderd om zo aan te geven dat het element klikbaar is. 
 
 
+**4. Headings and landmarks  Test**
+
+* De website maak goed gebruik van h1-h6 hiërarchie in logische volgorde. De koppen zijn duidelijk en overzichtelijk en ze maken goed gebruik van een semantisch passende niveau voor primaire, secundaire en tertiaire inhoud.
+
+* De website heeft nog wel een aantal verbeteringspunten met het gebruik van oriëntatiepunten en de rollen daarvan. De regio's van de pagina zijn goed verdeeld, behalve dat er geen gebruik word gemaakt van een `<main>` element. Buurtcampus heeft alle content in een `<section>` gestopt. De website zit ook vol met `<div>` elementen met geen duidelijke landmarks om door de pagina te heen te gaan en er is bijna geen gebruik gemaakt van de aria-roles om functies van een label aan te geven.
+
+![image](https://user-images.githubusercontent.com/112856590/197806686-26122993-8cbd-4d25-ab76-5b3208be6f80.png)
 
 
