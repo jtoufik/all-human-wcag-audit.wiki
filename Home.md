@@ -99,7 +99,7 @@
 
 # 2. Handmatige tests
 
-## 1. Keyboard-navigatie Test
+## 2.1 Keyboard-navigatie Test
 
 * Ik ben gaan navigeren met de (Tab) knop door de website en wat mij als eerst opvalt is dat hij wat linkjes overslaat.
 
@@ -110,7 +110,7 @@
 
 ***
 
-## 2. Screenreader Test
+## 2.2 Screenreader Test
 
 * Ik maakte gebruik van de VoiceOver optie om zo mijn screenreader te testen. Wat mij opviel is dat de informatiestroom wel logisch was, dat zat wel goed, maar alleen alle afbeeldingen hadden geen alt-tekst, waardoor je als beperkte persoon geen idee hebt wat daar nou staat, maar in meeste gevallen waren dat ook afbeeldingen die gebruikt worden voor vormgeving en die tellen natuurlijk niet mee.
 
@@ -120,7 +120,7 @@
 ***
 
 
-## 3. Interactive elements Test
+## 2.3 Interactive elements Test
 
 Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van niet-interactieve elementen. Het is moeilijk voor gebruikers om door een site of app te navigeren als ze niet kunnen zien of een element klikbaar is. 
 
@@ -134,7 +134,7 @@ Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van
 ***
 
 
-## 4. Headings and landmarks  Test
+## 2.4 Headings and landmarks  Test
 
 * De website maak goed gebruik van h1-h6 hiërarchie in logische volgorde. De koppen zijn duidelijk en overzichtelijk en ze maken goed gebruik van een semantisch passende niveau voor primaire, secundaire en tertiaire inhoud.
 
