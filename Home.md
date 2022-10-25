@@ -116,6 +116,10 @@
 
 * Alle bedieningselementen hebben wel een label, dat hebben ze goed gedaan. Helaas werd de context van de pagina niet opgelezen door de reader, dus alle inhoud van de pagina werd dus overgeslagen en de focus was eigenlijk meer op de linkjes en de uitleg er onder werd dan jammer genoeg niet opgelezen.
 
+
+***
+
+
 ## 3. Interactive elements Test
 
 Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van niet-interactieve elementen. Het is moeilijk voor gebruikers om door een site of app te navigeren als ze niet kunnen zien of een element klikbaar is. 
@@ -125,6 +129,9 @@ Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van
 ![image](https://user-images.githubusercontent.com/112856590/197801561-b4475d2d-14f0-4061-bcf1-91165be57507.png)
 
 * De linkjes wordt duidelijk weergeven op desktop met een underline, behalve in het menu balkje, hier krijgen de linkjes als je er over heen hovert geen underline. Bij de afbeeldingen is het te zien aan de cursor die veranderd om zo aan te geven dat het element klikbaar is. 
+
+
+***
 
 
 ## 4. Headings and landmarks  Test
