@@ -35,7 +35,7 @@
 
 * Correct geordende koppen die geen niveaus overslaan, geven de semantische structuur van de pagina weer, waardoor het gemakkelijker is om te navigeren en te begrijpen bij het gebruik van ondersteunende technologieën.
 
-* **Oplossing:** HTML Valideren.
+* **Oplossing:** toolbar.
 
 ***
 
