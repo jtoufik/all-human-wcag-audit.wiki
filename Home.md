@@ -136,7 +136,10 @@ Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van
 
 ## 2.4 Headings and landmarks  Test
 
-* De website maak goed gebruik van h1-h6 hiërarchie in logische volgorde. De koppen zijn duidelijk en overzichtelijk en ze maken goed gebruik van een semantisch passende niveau voor primaire, secundaire en tertiaire inhoud.
+* De website geen goed gebruik van h1-h6 hiërarchie was bijna in een logische volgorde. De koppen hebben nog wel verbeteringen nodig met betreft overzichtelijk en ze niet helemaal goed gebruik van een semantisch passende niveau voor primaire, secundaire en tertiaire inhoud.
+
+![image](https://user-images.githubusercontent.com/112856590/197990419-1b7e031f-d5da-4254-bcb4-efe9fc304f09.png)
+
 
 * De website heeft nog wel een aantal verbeteringspunten met het gebruik van oriëntatiepunten en de rollen daarvan. De regio's van de pagina zijn goed verdeeld, behalve dat er geen gebruik word gemaakt van een `<main>` element. Buurtcampus heeft alle content in een `<section>` gestopt. De website zit ook vol met `<div>` elementen met geen duidelijke landmarks om door de pagina te heen te gaan en er is bijna geen gebruik gemaakt van de aria-roles om functies van een label aan te geven.
 
