@@ -16,7 +16,7 @@
 
 * Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als "knop", waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers.
 
-* **Oplossing:**  (name) toevoegen als attribuut `<button name="subject">`.
+* **Oplossing:**  (name) toevoegen als attribuut `<span class="visuallyhidden">`.
 
 
 **2. Afbeelding-elementen hebben geen [alt]-attributen.**
@@ -29,7 +29,7 @@
 
 * Linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) die herkenbaar, uniek en focus-baar is, verbetert de navigatie-ervaring voor gebruikers van schermlezers.
 
-* **Oplossing:** Toevoegen van  `alt=""` attribuut.
+* **Oplossing:** Toevoegen van  `<span class="visuallyhidden">` attribuut.
 
 **4. Kop-elementen staan ​​niet in een sequentieel aflopende volgorde.**
 
